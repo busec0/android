@@ -2238,6 +2238,7 @@ because xbuild doesn't support framework reference assemblies.
 			ZipFlushFilesLimit="$(_ZipFlushFilesLimit)"
 			ZipFlushSizeLimit="$(_ZipFlushSizeLimit)"
 			ExcludeFiles="@(AndroidPackagingOptionsExclude)"
+			IncludeFiles="@(AndroidPackagingOptionsInclude)"
 			AndroidBinUtilsDirectory="$(AndroidBinUtilsDirectory)"
 			IntermediateOutputPath="$(IntermediateOutputPath)">
 		<Output TaskParameter="OutputFiles" ItemName="ApkFiles" />
@@ -2277,6 +2278,7 @@ because xbuild doesn't support framework reference assemblies.
 			ZipFlushFilesLimit="$(_ZipFlushFilesLimit)"
 			ZipFlushSizeLimit="$(_ZipFlushSizeLimit)"
 			ExcludeFiles="@(AndroidPackagingOptionsExclude)"
+			IncludeFiles="@(AndroidPackagingOptionsInclude)"
 			AndroidBinUtilsDirectory="$(AndroidBinUtilsDirectory)"
 			IntermediateOutputPath="$(IntermediateOutputPath)">
 		<Output TaskParameter="OutputFiles" ItemName="BaseZipFile" />
